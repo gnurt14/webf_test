@@ -1,0 +1,10 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Ensure full-height layout for WebF/embedded web */
+html,
+body,
+#root {
+  height: 100%;
+}
